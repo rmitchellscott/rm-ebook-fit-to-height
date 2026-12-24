@@ -26,6 +26,10 @@ vellum add ebook-fit-to-height
 2. Download `ebook-fit-to-height.so` from the [latest release](https://github.com/rmitchellscott/rm-ebook-fit-to-height/releases/latest) and place it in `/home/root/xovi/extensions.d/` on your reMarkable Paper Pro Move
 3. Restart xovi
 
+## Support
+
+For bug reports, feature requests, and questions, go to [support.scottlabs.io/p/ebook-fit-to-height](https://support.scottlabs.io/p/ebook-fit-to-height).
+
 ## License
 
 Copyright (C) 2026 Mitchell Scott
